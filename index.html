@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<!--
+  Portfolio Personal - Práctica Formativa 1 y 2
+  IFTS 16 - Frontend
+-->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio profesional de desarrollo frontend">
+  <title>Portfolio | Derek Del Canto - Desarrollador Frontend</title>
+  <!-- CSS externo para mantener separación de responsabilidades -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Google Fonts - Fuentes personalizadas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome para iconos vectoriales -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+ 
+
+  <!-- Header con navegación principal -->
+  <header id="main-header">
+    <div class="container header-container">
+      <h1 class="logo">Derek<span>Dev</span></h1>
+      <nav id="main-nav">
+        <!-- Lista horizontal para navegación (requerimiento práctica 2) -->
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal semántico -->
+  <main id="main-content">
+   
+    <!-- Sección de portada / inicio -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-container">
+        <article class="hero-text">
+          <p class="hero-greeting">¡Hola! Soy Derek Del Canto</p>
+          <h2 class="hero-title">Desarrollador Frontend en formación</h2>
+          <p class="hero-description">
+            Estudiante de la carrera de desarrollo de software en el IFTS 16.
+            Apasionado por crear experiencias web modernas, accesibles y responsivas.
+            Este portfolio es mi carta de presentación al mundo de la programación.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacto" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Contactame
+            </a>
+            <a href="#sobre-mi" class="btn btn-secondary">
+              <i class="fas fa-user"></i> Conoceme
+            </a>
+          </div>
+        </article>
+        <div class="hero-image-wrapper">
+          <img src="assets/img/derek_pic.jpeg" alt="Foto de perfil de Derek, desarrollador frontend" class="hero-image" width="400" height="400">
+          <!-- Capa con opacidad para efecto visual sobre la imagen -->
+          <div class="image-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Sobre mí -->
+    <section id="sobre-mi" class="about-section">
+      <div class="container">
+        <article class="about-content">
+          <h2 class="section-title">Sobre mí</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                Soy un estudiante entusiasta de desarrollo de software con enfoque en tecnologías web modernas.
+                Actualmente curso la materia Frontend en el IFTS 16, donde aprendo a construir interfaces
+                centradas en el usuario siguiendo estándares profesionales.
+              </p>
+              <p>
+                Mi objetivo es convertirme en desarrollador fullstack, dominando tanto el frontend como el backend.
+                Disfruto resolver problemas complejos y aprender nuevas herramientas cada día.
+                Me motiva la idea de que mi código pueda llegar a millones de personas.
+              </p>
+              <div class="about-stats">
+                <div class="stat-item">
+                  <span class="stat-number">2+</span>
+                  <span class="stat-label">Años aprendiendo</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">15+</span>
+                  <span class="stat-label">Proyectos prácticos</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">100%</span>
+                  <span class="stat-label">Compromiso</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección Qué hago / Servicios -->
+    <section id="servicios" class="services-section">
+      <div class="container">
+        <h2 class="section-title">¿Qué hago?</h2>
+        <p class="section-subtitle">Servicios que ofrezco y áreas en las que me especializo</p>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Desarrollo Web Frontend</h3>
+            <p>
+              Construcción de interfaces modernas con HTML5, CSS3 y JavaScript.
+              Maquetación semántica, accesible y optimizada para motores de búsqueda.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Diseño Responsivo</h3>
+            <p>
+              Adaptación de sitios web a todos los dispositivos: desktops, tablets y móviles.
+              Uso de media queries, flexbox y unidades relativas para layouts fluidos.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <h3>Estilizado CSS Avanzado</h3>
+            <p>
+              Personalización completa de componentes: tablas, formularios, navegación,
+              pseudoclases, combinadores y efectos visuales con opacidad y z-index.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Desarrollo Web Backend (Node.js + Express)</h3>
+            <p>
+              Creación de servidores y APIs REST con Node.js y Express, enfocadas en rendimiento, escalabilidad y buenas prácticas. Implementación de rutas, controladores y middlewares; gestión de autenticación y permisos; validación de datos y manejo robusto de errores. Integración con bases de datos (por ejemplo, MongoDB o SQL) y conexión con el frontend para construir aplicaciones completas de punta a punta.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-chalkboard-user"></i>
+            </div>
+            <h3>Profesor nativo TEFL(teach English as a foreign language)</h3>
+            <p>
+              Profesional bilingüe con más de 18 años de experiencia en enseñanza de inglés como lengua extranjera en contextos corporativos y técnicos. He trabajado como docente, diseñador curricular y director académico, formando a adultos y ejecutivos en comunicación profesional. Soy fundador de una consultora de capacitación lingüística para industrias técnicas y he impartido clases presenciales y online, aplicando metodologías basadas en la teoría de Krashen. Cuento con certificación TEFL y especialización en enseñanza online de Arizona State University, además de formación como traductor e intérprete inglés-español, lo que complementa mi enfoque práctico y orientado a resultados.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3>Gestión de Bases de Datos (MongoDB & SQL)</h3>
+            <p>
+              Diseño y administración de bases de datos relacionales y NoSQL. Implementación de esquemas, 
+              optimización de consultas y modelado de datos para garantizar la integridad, 
+              seguridad y el rendimiento de las aplicaciones.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Tecnologías con tabla -->
+    <section id="tecnologias" class="tech-section">
+      <div class="container">
+        <h2 class="section-title">Mis Tecnologías</h2>
+        <p class="section-subtitle">Stack actual, tecnologías en aprendizaje y áreas de interés</p>
+        <!--
+          Tabla para listar tecnologías (requerimiento práctica 1).
+          En la práctica 2 se mejora con estilos personalizados y nth-child.
+        -->
+        <div class="table-wrapper">
+          <table class="tech-table">
+            <thead>
+              <tr>
+                <th>Tecnología</th>
+                <th>Nivel</th>
+                <th>Estado</th>
+                <th>Categoría</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><i class="fab fa-html5"></i> HTML5</td>
+                <td>Avanzado</td>
+                <td><span class="badge badge-active">Activo</span></td>
+                <td>Estructura</td>
+              </tr>
+              <tr>
+                <td><i class="fab fa-css3-alt"></i> CSS3</td>
+                <td>Avanzado</td>
+                <td><span class="badge badge-active">Activo</span></td>
+                <td>Estilos</td>
+              </tr>
+              <tr>
+                <td><i class="fab fa-js"></i> JavaScript</td>
+                <td>Intermedio</td>
+                <td><span class="badge badge-learning">Aprendiendo</span></td>
+                <td>Lógica</td>
+              </tr>
+              <tr>
+                <td><i class="fab fa-git-alt"></i> Git</td>
+                <td>Intermedio</td>
+                <td><span class="badge badge-active">Activo</span></td>
+                <td>Control de versiones</td>
+              </tr>
+              <tr>
+                <td><i class="fab fa-react"></i> React</td>
+                <td>Básico</td>
+                <td><span class="badge badge-learning">Aprendiendo</span></td>
+                <td>Framework</td>
+              </tr>
+              <tr>
+                <td><i class="fab fa-node-js"></i> Node.js</td>
+                <td>Básico</td>
+                <td><span class="badge badge-planned">Aprendiendo</span></td>
+                <td>Backend</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de contacto con formulario -->
+    <section id="contacto" class="contact-section">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">¿Tenés un proyecto en mente? Escribime y conversemos</p>
+        <div class="contact-wrapper">
+          <article class="contact-info">
+            <h3>Información de contacto</h3>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <span>derek.delcanto@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <span>+54 11 56351367</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Buenos Aires, Argentina</span>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/DmanBaires" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/derekdelcantosabag/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="https://x.com/cumeja" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </div>
+          </article>
+          <!--
+            Formulario de contacto sencillo sin funcionalidad backend (requerimiento práctica 1).
+            Campos: nombre, apellido, email, telefono y boton submit. Todavía no esta implementado pero la idea es que me puedan escribir algún mensaje.
+          -->
+          <form class="contact-form" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+54 11 1234-5678">
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contame sobre tu proyecto..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <i class="fas fa-paper-plane"></i> Enviar mensaje
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer del sitio -->
+  <footer id="main-footer">
+    <div class="container">
+      <p class="footer-text">
+        &copy; 2026 Derek Dev. Portfolio creado para la materia Frontend - IFTS 16.
+      </p>
+      <p class="footer-subtext">
+        Construido con <i class="fas fa-heart"></i> usando HTML5 y CSS3
+      </p>
+    </div>
+  </footer>
+
+ 
+</body>
+</html>
